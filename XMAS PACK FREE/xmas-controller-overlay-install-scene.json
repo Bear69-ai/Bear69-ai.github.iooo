@@ -1,0 +1,252 @@
+{
+    "DesktopAudioDevice1": {
+        "prev_ver": 536870916,
+        "name": "Desktop Audio",
+        "uuid": "5286b171-e098-4c6d-b34c-c3edce1b9c9d",
+        "id": "wasapi_output_capture",
+        "versioned_id": "wasapi_output_capture",
+        "settings": {
+            "device_id": "{0.0.0.00000000}.{2935e98e-4ea0-4f4a-b638-5efa908bb402}"
+        },
+        "mixers": 255,
+        "sync": 0,
+        "flags": 0,
+        "volume": 1.0,
+        "balance": 0.5,
+        "enabled": true,
+        "muted": false,
+        "push-to-mute": false,
+        "push-to-mute-delay": 0,
+        "push-to-talk": false,
+        "push-to-talk-delay": 0,
+        "hotkeys": {
+            "libobs.mute": [],
+            "libobs.unmute": [],
+            "libobs.push-to-mute": [],
+            "libobs.push-to-talk": []
+        },
+        "deinterlace_mode": 0,
+        "deinterlace_field_order": 0,
+        "monitoring_type": 0,
+        "private_settings": {}
+    },
+    "AuxAudioDevice1": {
+        "prev_ver": 536870916,
+        "name": "Mic/Aux",
+        "uuid": "88cc690c-eb08-4362-98e2-1f38d8d81f6b",
+        "id": "wasapi_input_capture",
+        "versioned_id": "wasapi_input_capture",
+        "settings": {
+            "device_id": "default"
+        },
+        "mixers": 255,
+        "sync": 0,
+        "flags": 0,
+        "volume": 1.0,
+        "balance": 0.5,
+        "enabled": true,
+        "muted": true,
+        "push-to-mute": false,
+        "push-to-mute-delay": 0,
+        "push-to-talk": false,
+        "push-to-talk-delay": 0,
+        "hotkeys": {
+            "libobs.mute": [],
+            "libobs.unmute": [],
+            "libobs.push-to-mute": [],
+            "libobs.push-to-talk": []
+        },
+        "deinterlace_mode": 0,
+        "deinterlace_field_order": 0,
+        "monitoring_type": 0,
+        "private_settings": {}
+    },
+    "current_scene": "Scene",
+    "current_program_scene": "Scene",
+    "scene_order": [
+        {
+            "name": "Scene"
+        }
+    ],
+    "name": "Untitled 2",
+    "groups": [],
+    "quick_transitions": [],
+    "transitions": [],
+    "saved_projectors": [],
+    "canvases": [],
+    "current_transition": "Fade",
+    "transition_duration": 300,
+    "preview_locked": false,
+    "scaling_enabled": false,
+    "scaling_level": -20,
+    "scaling_off_x": 0.0,
+    "scaling_off_y": 0.0,
+    "virtual-camera": {
+        "type2": 3
+    },
+    "modules": {
+        "auto-scene-switcher": {
+            "interval": 300,
+            "non_matching_scene": "",
+            "switch_if_not_matching": false,
+            "active": false,
+            "switches": []
+        },
+        "captions": {
+            "source": "",
+            "enabled": false,
+            "lang_id": 2057,
+            "provider": "mssapi"
+        },
+        "output-timer": {
+            "streamTimerHours": 0,
+            "streamTimerMinutes": 0,
+            "streamTimerSeconds": 30,
+            "recordTimerHours": 0,
+            "recordTimerMinutes": 0,
+            "recordTimerSeconds": 30,
+            "autoStartStreamTimer": false,
+            "autoStartRecordTimer": false,
+            "pauseRecordTimer": true
+        },
+        "scripts-tool": []
+    },
+    "resolution": {
+        "x": 1920,
+        "y": 1080
+    },
+    "version": 2,
+    "migration_resolution": {
+        "x": 1366,
+        "y": 768
+    },
+    "sources": [
+        {
+            "prev_ver": 536870916,
+            "name": "ps4",
+            "uuid": "025cc30e-1aa5-4836-a819-a3ee09d7bf9b",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "undo_uuid": "025cc30e-1aa5-4836-a819-a3ee09d7bf9b",
+                "url": "https://app.gpv.gg/?p=1&s=8",
+                "width": 850,
+                "height": 650,
+                "shutdown": true,
+                "restart_when_active": true,
+                "css": "/* ======================================\n   PS4 WHITE CONTROLLER + XMAS PACK (FULL)\n   ====================================== */\n\n/*----- BASE STYLING -----*/\n.controller.ds4.white {\n    background-image: url(https://imgur.com/2M0AGA1.png);\n\n    /* Prevent clipping */\n    overflow: visible !important;\n    transform-origin: center !important;\n    position: center;\n\n    /* Xmas glow */\n    animation: holidayGlow 3s ease-in-out infinite alternate;\n}\n\n.ds4.white.disconnected {\n    background: url(ps4-assets/disconnected.svg);\n}\n\n.ds4.white .trigger {\n    background-image: url(https://imgur.com/JgKdM8S.png);\n\n    /* Christmas lights */\n    animation: christmasLights 1.8s infinite;\n}\n\n.ds4.white .bumper {\n    background-image: url(https://imgur.com/qLVMOni.png);\n}\n\n.ds4.white .touchpad.pressed {\n    background-image: url(ps4-white-assets/touchpad.svg);\n}\n\n.ds4.white .back, \n.ds4 .start {\n    background-image: url();\n}\n\n.ds4.white .button {\n    background-image: url(https://imgur.com/PDagVh1.png);\n\n    /* Xmas twinkle */\n    animation: twinkle 1.4s ease-in-out infinite;\n}\n\n.ds4.white .stick {\n    background-image: url(https://imgur.com/Tx97luU.png);\n\n    /* Candy cane pulse */\n    animation: candyPulse 1.2s ease-in-out infinite;\n}\n\n.ds4.white .face {\n    background-image: url(https://imgur.com/twxCRuB.png);\n\n    /* Sparkling buttons */\n    animation: sparkle 1.6s infinite ease-in-out;\n}\n\n/* ======================================\n   === XMAS ANIMATIONS (FIXED, NO SNOW) ==\n   ====================================== */\n\n/* Red/green/gold glow */\n@keyframes holidayGlow {\n    0%   { filter: drop-shadow(0 0 6px red); }\n    50%  { filter: drop-shadow(0 0 10px green); }\n    100% { filter: drop-shadow(0 0 6px gold); }\n}\n\n/* Twinkle on main buttons */\n@keyframes twinkle {\n    0%   { filter: brightness(100%); }\n    50%  { filter: brightness(170%); }\n    100% { filter: brightness(100%); }\n}\n\n/* Candy cane wobble on sticks */\n@keyframes candyPulse {\n    0%   { transform: scale(1); }\n    50%  { transform: scale(1.1) rotate(2deg); }\n    100% { transform: scale(1); }\n}\n\n/* Christmas lights cycling on triggers */\n@keyframes christmasLights {\n    0%   { filter: drop-shadow(0 0 5px red); }\n    25%  { filter: drop-shadow(0 0 5px green); }\n    50%  { filter: drop-shadow(0 0 5px blue); }\n    75%  { filter: drop-shadow(0 0 5px gold); }\n    100% { filter: drop-shadow(0 0 5px red); }\n}\n\n/* Face buttons sparkle */\n@keyframes sparkle {\n    0%   { transform: scale(1); filter: brightness(100%); }\n    50%  { transform: scale(1.05); filter: brightness(180%); }\n    100% { transform: scale(1); filter: brightness(100%); }\n}\n\n/* ======================================\n   FIX TO PREVENT CUTTING\n   ====================================== */\n\n.controller,\n.controller.ds4,\n.controller.ds4.white {\n    overflow: visible !important;\n    transform-origin: center !important;\n}\n"
+            },
+            "mixers": 255,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "libobs.mute": [],
+                "libobs.unmute": [],
+                "libobs.push-to-mute": [],
+                "libobs.push-to-talk": [],
+                "ObsBrowser.Refresh": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870916,
+            "name": "Scene",
+            "uuid": "e496aba1-9683-45b7-a39d-66cf2ed214c3",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "custom_size": false,
+                "id_counter": 42,
+                "items": [
+                    {
+                        "name": "ps4",
+                        "source_uuid": "025cc30e-1aa5-4836-a819-a3ee09d7bf9b",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 2,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 30,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "bounds_rel": {
+                            "x": 3.555555582046509,
+                            "y": 2.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.30": [],
+                "libobs.hide_scene_item.30": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {}
+        }
+    ]
+}

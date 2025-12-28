@@ -1,0 +1,118 @@
+URL: https://app.gpv.gg/?p=1&s=8
+
+SIZE: 850x650
+
+CSS:
+/* ======================================
+   PS4 WHITE CONTROLLER + XMAS PACK (FULL)
+   ====================================== */
+
+/*----- BASE STYLING -----*/
+.controller.ds4.white {
+    background-image: url(https://imgur.com/2M0AGA1.png);
+
+    /* Prevent clipping */
+    overflow: visible !important;
+    transform-origin: center !important;
+    position: center;
+
+    /* Xmas glow */
+    animation: holidayGlow 3s ease-in-out infinite alternate;
+}
+
+.ds4.white.disconnected {
+    background: url(ps4-assets/disconnected.svg);
+}
+
+.ds4.white .trigger {
+    background-image: url(https://imgur.com/JgKdM8S.png);
+
+    /* Christmas lights */
+    animation: christmasLights 1.8s infinite;
+}
+
+.ds4.white .bumper {
+    background-image: url(https://imgur.com/qLVMOni.png);
+}
+
+.ds4.white .touchpad.pressed {
+    background-image: url(ps4-white-assets/touchpad.svg);
+}
+
+.ds4.white .back, 
+.ds4 .start {
+    background-image: url();
+}
+
+.ds4.white .button {
+    background-image: url(https://imgur.com/PDagVh1.png);
+
+    /* Xmas twinkle */
+    animation: twinkle 1.4s ease-in-out infinite;
+}
+
+.ds4.white .stick {
+    background-image: url(https://imgur.com/Tx97luU.png);
+
+    /* Candy cane pulse */
+    animation: candyPulse 1.2s ease-in-out infinite;
+}
+
+.ds4.white .face {
+    background-image: url(https://imgur.com/twxCRuB.png);
+
+    /* Sparkling buttons */
+    animation: sparkle 1.6s infinite ease-in-out;
+}
+
+/* ======================================
+   === XMAS ANIMATIONS (FIXED, NO SNOW) ==
+   ====================================== */
+
+/* Red/green/gold glow */
+@keyframes holidayGlow {
+    0%   { filter: drop-shadow(0 0 6px red); }
+    50%  { filter: drop-shadow(0 0 10px green); }
+    100% { filter: drop-shadow(0 0 6px gold); }
+}
+
+/* Twinkle on main buttons */
+@keyframes twinkle {
+    0%   { filter: brightness(100%); }
+    50%  { filter: brightness(170%); }
+    100% { filter: brightness(100%); }
+}
+
+/* Candy cane wobble on sticks */
+@keyframes candyPulse {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.1) rotate(2deg); }
+    100% { transform: scale(1); }
+}
+
+/* Christmas lights cycling on triggers */
+@keyframes christmasLights {
+    0%   { filter: drop-shadow(0 0 5px red); }
+    25%  { filter: drop-shadow(0 0 5px green); }
+    50%  { filter: drop-shadow(0 0 5px blue); }
+    75%  { filter: drop-shadow(0 0 5px gold); }
+    100% { filter: drop-shadow(0 0 5px red); }
+}
+
+/* Face buttons sparkle */
+@keyframes sparkle {
+    0%   { transform: scale(1); filter: brightness(100%); }
+    50%  { transform: scale(1.05); filter: brightness(180%); }
+    100% { transform: scale(1); filter: brightness(100%); }
+}
+
+/* ======================================
+   FIX TO PREVENT CUTTING
+   ====================================== */
+
+.controller,
+.controller.ds4,
+.controller.ds4.white {
+    overflow: visible !important;
+    transform-origin: center !important;
+}
